@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>Wispify Sync</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="mark">♫</div>
+      <div>
+        <p class="eyebrow">YOUR LIBRARY, YOUR WAY</p>
+        <h1>Wispify <span>Sync</span></h1>
+      </div>
+      <div class="status"><i id="dot"></i><span id="statusText">Not connected</span></div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">SPOTIFY → SOUNDCLOUD</p>
+      <h2>Keep your playlist<br><em>in rhythm.</em></h2>
+      <p class="sub">Spotify stays your master library. Wispify will find playable SoundCloud versions and remember your matches.</p>
+    </section>
+
+    <section class="panel">
+      <label for="serverUrl">Render WebSocket address</label>
+      <input id="serverUrl" spellcheck="false" autocomplete="url" placeholder="wss://your-service.onrender.com/ws">
+      <div class="actions">
+        <button id="connectBtn" class="primary">Connect</button>
+        <button id="disconnectBtn" class="secondary" disabled>Disconnect</button>
+      </div>
+      <p class="hint">Use your separate Wispify Sync service URL ending in <code>/ws</code>. This is not the Wisp proxy URL.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panelTitle">
+        <div>
+          <p class="eyebrow">STAGE 1</p>
+          <h3>Connection test</h3>
+        </div>
+        <span class="pill">Backend link</span>
+      </div>
+      <p id="result" class="result">Connect to your Render service to test the link.</p>
+      <button id="testBtn" class="secondary wide" disabled>Test connection</button>
+    </section>
+
+    <section class="panel muted">
+      <p class="eyebrow">COMING NEXT</p>
+      <div class="todo"><b>01</b><span>Authorize Spotify to read your playlists</span><small>Next</small></div>
+      <div class="todo"><b>02</b><span>Find SoundCloud matches</span><small>Next</small></div>
+      <div class="todo"><b>03</b><span>Save matches and create a reusable playlist link</span><small>Next</small></div>
+    </section>
+
+    <footer>Wispify Sync · Prototype 0.1 · No audio is downloaded.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
